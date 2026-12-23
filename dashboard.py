@@ -120,7 +120,7 @@ with tab1:
     st.subheader("การกระจายตัวของราคา (Boxplot)")
     fig, ax = plt.subplots(figsize=(10, 4))
     filtered_df[selected_fuels].plot(kind="box", vert=False, ax=ax)
-    ax.set_xlabel("ราคา (บาท/ลิตร)")
+    ax.set_xlabel("Price (THB/Liter)")
     st.pyplot(fig)
 
     with st.expander("ดูตารางข้อมูลที่กรองแล้ว"):
